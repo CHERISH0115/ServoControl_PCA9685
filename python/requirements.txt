@@ -1,0 +1,9 @@
+# PCA9685 舵机上位机控制软件 依赖
+# 安装: pip3 install -r requirements.txt
+
+# I2C 通信
+smbus2>=0.4.3
+
+# Qt GUI（树莓派通常已预装，若未安装则执行下面命令）
+# sudo apt install python3-pyqt5
+PyQt5>=5.15.0
